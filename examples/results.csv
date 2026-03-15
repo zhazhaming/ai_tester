@@ -1,0 +1,8 @@
+test_case,status,execution_time,duration,timestamp
+login,pass,2345,2.3s,2026-03-15 10:23:46
+register,pass,1567,1.5s,2026-03-15 10:23:47
+api_test,pass,2345,0.8s,2026-03-15 10:23:47
+database_connect,fail,0,0.0s,2026-03-15 10:23:46
+user_register,fail,0,0.0s,2026-03-15 10:23:47
+memory_check,pass,1234,1.1s,2026-03-15 10:23:47
+api_endpoint,fail,0,0.0s,2026-03-15 10:23:48
